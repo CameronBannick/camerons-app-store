@@ -1,17 +1,107 @@
-﻿{
+{
     "name":  "Cameron\u0027s App Store",
     "apps":  [
+                 {
+                     "id":  "study-planner",
+                     "name":  "StudyTracker",
+                     "tagline":  "Plan study, music and career sessions, and feed them to LevelUp",
+                     "description":  "Plans and times the four areas it owns for LevelUp: Tech Skills, Musicianship, Career, and Study Math. Schedule sessions on a day or week grid, run a timer, set weekly targets for every area like 3 LinkedIn posts, and break study subjects into modules and lessons. Every completed session checks the matching activity off in LevelUp automatically. Styled after the Solo Leveling System. Works fully offline.",
+                     "version":  "1.0.8",
+                     "category":  "Productivity",
+                     "updated":  "2026-09-25",
+                     "icon":  "icons/study-planner.png",
+                     "apk":  "apps/study-planner-1.0.8.apk",
+                     "size":  "5.4 MB",
+                     "screenshots":  [
+
+                                     ]
+                 },
+                 {
+                     "id":  "training-tracker",
+                     "name":  "TrainingTracker",
+                     "tagline":  "Plan and time training sessions, and feed them to LevelUp",
+                     "description":  "Owns Strength \u0026 Combat Skills for LevelUp: BJJ, Muay Thai, Boxing, MMA, Strength and Conditioning, and Workouts. Schedule sessions on a day or week grid, run a timer, and set weekly targets like 3 BJJ and 2 Muay Thai. Log sets, reps and weights for lifting and workouts, and run timed intervals with a guided beeping timer. Every completed session checks the matching activity off in LevelUp automatically. Cloud backup. Styled after the Solo Leveling System.",
+                     "version":  "1.0.1",
+                     "category":  "Health",
+                     "updated":  "2026-10-07",
+                     "icon":  "icons/training-tracker.png",
+                     "apk":  "apps/training-tracker-1.0.1.apk",
+                     "size":  "5.4 MB",
+                     "screenshots":  [
+
+                                     ]
+                 },
                  {
                      "id":  "video-game-life",
                      "name":  "LevelUp",
                      "tagline":  "Level up your life across nine categories",
-                     "description":  "A gamified personal-development tracker. Earn XP and level up across nine life categories, log activities and daily habits, schedule events, and track vices with streaks. Works fully offline.",
-                     "version":  "1.5.3",
-                     "category":  "Lifestyle",
-                     "updated":  "2026-06-02",
+                     "description":  "A gamified personal-development tracker. Earn XP and level up across nine life categories, read a plain-English consult on your last seven days, and collect completions from HabitTracker, TrainingTracker, WeeklyPlanner and ProtocolsTracker. Works fully offline.",
+                     "version":  "1.5.30",
+                     "category":  "Productivity",
+                     "updated":  "2026-10-07",
                      "icon":  "icons/video-game-life.png",
-                     "apk":  "apps/video-game-life-1.5.3.apk",
-                     "size":  "26.4 MB",
+                     "apk":  "apps/video-game-life-1.5.30.apk",
+                     "size":  "26.3 MB",
+                     "screenshots":  [
+
+                                     ]
+                 },
+                 {
+                     "id":  "financial-tracker",
+                     "name":  "FinancialTracker",
+                     "tagline":  "Budget, paycheck split, debts and accounts, fed to LevelUp",
+                     "description":  "Owns Financial Well-Being for LevelUp. Import your budget workbook, enter a paycheck and see exactly where it goes (bills per card, debt payments, savings, and what is left for you). Track monthly expenses and debts, log Emergency Fund, 401k and Roth IRA contributions, and pay off debts one by one for XP. Links SoFi and Fidelity through Plaid for live balances. Encrypted cloud backup. Styled after the Solo Leveling System.",
+                     "version":  "1.0.1",
+                     "category":  "Finance",
+                     "updated":  "2026-10-07",
+                     "icon":  "icons/financial-tracker.png",
+                     "apk":  "apps/financial-tracker-1.0.1.apk",
+                     "size":  "5.2 MB",
+                     "screenshots":  [
+
+                                     ]
+                 },
+                 {
+                     "id":  "habit-tracker",
+                     "name":  "HabitTracker",
+                     "tagline":  "Daily habits and weekly tasks, fed to LevelUp",
+                     "description":  "Owns two areas for LevelUp: daily habits and weekly tasks. Plan habits day by day (each week pre-fills from the last) and keep a weekly to-do list. Every check-off lands in LevelUp with its XP automatically. Styled after the Solo Leveling System. Works fully offline.",
+                     "version":  "1.0.5",
+                     "category":  "Productivity",
+                     "updated":  "2026-10-07",
+                     "icon":  "icons/habit-tracker.png",
+                     "apk":  "apps/habit-tracker-1.0.5.apk",
+                     "size":  "5.1 MB",
+                     "screenshots":  [
+
+                                     ]
+                 },
+                 {
+                     "id":  "pep-in-your-step",
+                     "name":  "ProtocolsTracker",
+                     "tagline":  "Stacks, weekly protocols and sober counters",
+                     "description":  "Group your supplements and peptides into Morning, Evening and Sleep stacks, each with one daily reminder. Count protocols per week, and keep a sober counter per vice that only resets when you log a slip. Every stack cleared, weekly target hit and clean day lands in LevelUp with its XP. Styled after the Solo Leveling System. Works fully offline.",
+                     "version":  "1.0.12",
+                     "category":  "Health",
+                     "updated":  "2026-10-07",
+                     "icon":  "icons/pep-in-your-step.png",
+                     "apk":  "apps/pep-in-your-step-1.0.12.apk",
+                     "size":  "4.3 MB",
+                     "screenshots":  [
+
+                                     ]
+                 },
+                 {
+                     "id":  "training-stack",
+                     "name":  "Optimize",
+                     "tagline":  "Log training, a stack, and weekly goals",
+                     "description":  "Log martial arts classes and workouts on a Monday-start week, and set a weekly target for each one. Check off a morning and evening stack every day. Recovery only shows up on days you log training. A calculator turns a vial, the water you add, and a dose you type into syringe units. Everything stays on the device.",
+                     "version":  "1.0.1",
+                     "category":  "Health",
+                     "updated":  "2026-12-05",
+                     "icon":  "icons/training-stack.png",
+                     "apk":  "apps/training-stack-1.0.1.apk",
+                     "size":  "4.1 MB",
                      "screenshots":  [
 
                                      ]
