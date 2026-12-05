@@ -90,6 +90,21 @@
                      "screenshots":  [
 
                                      ]
+                 },
+                 {
+                     "id":  "training-stack",
+                     "name":  "Training Stack",
+                     "tagline":  "Log training, a stack, and weekly goals",
+                     "description":  "Log martial arts classes and workouts on a Monday-start week, and set a weekly target for each one. Check off a morning and evening stack every day. Recovery only shows up on days you log training. A calculator turns a vial, the water you add, and a dose you type into syringe units. Everything stays on the device.",
+                     "version":  "1.0.0",
+                     "category":  "Health",
+                     "updated":  "2026-12-05",
+                     "icon":  "icons/training-stack.png",
+                     "apk":  "apps/training-stack-1.0.0.apk",
+                     "size":  "4.1 MB",
+                     "screenshots":  [
+
+                                     ]
                  }
              ]
 }
