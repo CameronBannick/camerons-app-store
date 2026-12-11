@@ -95,12 +95,12 @@
                      "id":  "training-stack",
                      "name":  "Optimize",
                      "tagline":  "Log training, a stack, and weekly goals",
-                     "description":  "Plan classes and workouts on a Monday-start week, then mark a session done when you train. Set a weekly target for each one. Move through the week and check off morning and evening stacks for each day. A dose can be every day or on the days you pick. Recovery shows up after you mark a session done. A calculator turns a vial, the water you add, and a dose you type into syringe units. Everything stays on the device.",
-                     "version":  "1.0.3",
+                     "description":  "Plan classes and workouts on a Monday-start week, then mark a session done when you train. Set a weekly target for each one. Move through the week and check off morning and evening stacks for each day. A dose can be every day or on the days you pick. A calculator turns a vial, the water you add, and a dose you type into syringe units. Everything stays on the device.",
+                     "version":  "1.0.4",
                      "category":  "Health",
                      "updated":  "2026-12-10",
                      "icon":  "icons/training-stack.png",
-                     "apk":  "apps/training-stack-1.0.3.apk",
+                     "apk":  "apps/training-stack-1.0.4.apk",
                      "size":  "4.1 MB",
                      "screenshots":  [
 
