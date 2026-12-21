@@ -105,6 +105,21 @@
                      "screenshots":  [
 
                                      ]
+                 },
+                 {
+                     "id":  "mobilize",
+                     "name":  "Mobilize",
+                     "tagline":  "Study and training planner",
+                     "description":  "Star the study subjects and training activities you want to prioritize, then schedule them on a Monday-start week calendar and check sessions off. Everything stays on the device.",
+                     "version":  "1.0.0",
+                     "category":  "Productivity",
+                     "updated":  "2026-12-20",
+                     "icon":  "icons/mobilize.png",
+                     "apk":  "apps/mobilize-1.0.0.apk",
+                     "size":  "4.0 MB",
+                     "screenshots":  [
+
+                                     ]
                  }
              ]
 }
